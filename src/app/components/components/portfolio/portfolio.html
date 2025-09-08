@@ -1,0 +1,57 @@
+<!-- portfolio.html -->
+<section class="portfolio-section">
+  <div class="container">
+    <h2 class="section-title">معرض أعمالنا</h2>
+    <p class="section-subtitle">
+      تعرف على بعض المدرسين الذين ساعدناهم في تطوير حضورهم الرقمي
+    </p>
+
+    <div class="portfolio-grid">
+      <div class="portfolio-card" *ngFor="let item of pagedItems">
+        <div class="card-image">
+          <img [src]="item.image" [alt]="item.name" />
+          <div class="social-links">
+            <a href="#" class="social-icon"
+              ><i class="ri-instagram-line"></i
+            ></a>
+            <a href="#" class="social-icon"><i class="ri-facebook-line"></i></a>
+            <a href="#" class="social-icon"><i class="ri-youtube-line"></i></a>
+            <a href="#" class="social-icon"><i class="ri-tiktok-line"></i></a>
+          </div>
+        </div>
+        <div class="card-content">
+          <h3>{{ item.name }}</h3>
+          <p class="subject">{{ item.subject }}</p>
+          <p class="bio">{{ item.bio }}</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="pagination" *ngIf="pageNumbers.length > 1">
+      <button
+        class="nav-btn"
+        (click)="prevPage()"
+        [disabled]="currentPage === 1"
+      >
+        <i class="ri-arrow-right-s-line"></i>
+      </button>
+
+      <span
+        *ngFor="let page of pageNumbers"
+        class="page-number"
+        [class.active]="page === currentPage"
+        (click)="setPage(page)"
+      >
+        {{ page }}
+      </span>
+
+      <button
+        class="nav-btn"
+        (click)="nextPage()"
+        [disabled]="currentPage === totalPages"
+      >
+        <i class="ri-arrow-left-s-line"></i>
+      </button>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,20 @@
+<header class="main-header">
+  <div class="container">
+    <div class="logo">
+      <img src="assets/images/AtoZ-logo.png" alt="شعار AToZ" />
+    </div>
+<nav>
+  <div class="menu-toggle" (click)="toggleMenu()">
+    <i class="ri-menu-line"></i>
+  </div>
+  <ul [class.open]="menuOpen">
+    <li><a href="#hero">الرئيسية</a></li>
+    <li><a href="#services">خدماتنا</a></li>
+    <li><a href="#portfolio">معرض المعلمين</a></li>
+    <li><a href="#testimonials">آراء العملاء</a></li>
+    <li><a href="#contact" class="contact-btn">تواصل معنا</a></li>
+  </ul>
+</nav>
+
+  </div>
+</header>

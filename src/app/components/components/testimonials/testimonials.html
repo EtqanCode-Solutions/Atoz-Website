@@ -1,0 +1,43 @@
+<section class="testimonials-section">
+  <div class="testimonials-container">
+    <div class="testimonials-header">
+      <h2 class="section-title">أصوات الثقة</h2>
+      <p class="section-subtitle">كلمات من قلب التجربة</p>
+    </div>
+
+    <div class="testimonials-mosaic">
+      <div class="testimonial-card" *ngFor="let t of testimonials; let i = index"
+           [style.transform]="'rotate(' + rotations[i] + 'deg)'"
+           [style.z-index]="activeCard === i ? 10 : 1"
+           (click)="activateCard(i)">
+        <div class="card-content" [class.active]="activeCard === i">
+          <div class="card-image">
+            <img [src]="t.image" [alt]="t.name">
+          </div>
+          <div class="card-text">
+            <div class="quote-icon">“</div>
+            <p class="testimonial-text">{{t.message}}</p>
+            <div class="author-info">
+              <h4>{{t.name}}</h4>
+              <p class="title">{{t.title}}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonials-nav">
+      <button class="nav-btn" (click)="prevTestimonial()">
+        <i class="ri-arrow-right-line"></i>
+      </button>
+      <div class="nav-dots">
+        <span *ngFor="let t of testimonials; let i = index" 
+              [class.active]="activeCard === i"
+              (click)="activateCard(i)"></span>
+      </div>
+      <button class="nav-btn" (click)="nextTestimonial()">
+        <i class="ri-arrow-left-line"></i>
+      </button>
+    </div>
+  </div>
+</section>

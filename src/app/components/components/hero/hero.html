@@ -1,0 +1,62 @@
+<section class="hero-slider">
+  <div class="slides">
+    <div
+      class="slide active"
+      style="background-image: url('assets/images/hero-cover 1.jpg')"
+    >
+      <div class="overlay"></div>
+      <div class="content">
+        <h1>مدرّسك العربي المميز</h1>
+        <p>مع "لغة خادم أهل الجنة" نتعلّم العربية بأسلوب بسيط وفعّال</p>
+        <button class="cta-button">إبدأ الآن</button>
+      </div>
+    </div>
+    <div
+      class="slide"
+      style="background-image: url('assets/images/hero-cover 2.jpg')"
+    >
+      <div class="overlay"></div>
+      <div class="content">
+        <h1>الأستاذ خالد ناصر</h1>
+        <p>
+          مدرس اللغة الإنجليزية بخبرة واسعة في تبسيط المفاهيم وتحقيق أفضل
+          النتائج
+        </p>
+        <button class="cta-button">تعرف أكثر</button>
+      </div>
+    </div>
+        <div
+      class="slide"
+      style="background-image: url('assets/images/hero-cover 3.jpg')"
+    >
+      <div class="overlay"></div>
+      <div class="content">
+        <h1>الأستاذ خالد ناصر</h1>
+        <p>
+          مدرس اللغة الإنجليزية بخبرة واسعة في تبسيط المفاهيم وتحقيق أفضل
+          النتائج
+        </p>
+        <button class="cta-button">تعرف أكثر</button>
+      </div>
+    </div>
+    <!-- Add more slides as needed -->
+  </div>
+
+  <button class="slider-nav prev" (click)="prevSlide()">
+    <svg viewBox="0 0 24 24">
+      <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z" />
+    </svg>
+  </button>
+  <button class="slider-nav next" (click)="nextSlide()">
+    <svg viewBox="0 0 24 24">
+      <path d="M15.41 16.59L10.83 12l4.58-4.59L14 6l-6 6 6 6 1.41-1.41z" />
+    </svg>
+  </button>
+
+  <div class="slider-dots">
+    <span class="dot active" (click)="goToSlide(0)"></span>
+    <span class="dot" (click)="goToSlide(1)"></span>
+    <span class="dot" (click)="goToSlide(2)"></span>
+    <!-- Add more dots as needed -->
+  </div>
+</section>
